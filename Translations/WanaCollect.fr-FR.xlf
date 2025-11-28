@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="fr-FR" original="WanaCollect.g.xlf">
+    <body>
+      <group id="body">
+        <trans-unit id="Page 2017434175 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Put-Away</source>
+          <target>Rangements Click &amp; Collect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Put-Away - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2017434175 - Control 2881437613 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>External Document No.</source>
+          <target>N° doc. externe</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Put-Away - Control ExternalDocumentNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2017434175 - Control 681009761 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order No.</source>
+          <target>N° commande</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Put-Away - Control OrderNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2017434175 - Control 3037438984 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <target>Date comptabilisation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Put-Away - Control PostingDate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2017434175 - Control 2747622135 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sell-to Contact</source>
+          <target>Contact donneur d’ordre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Put-Away - Control SelltoContact - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2017434175 - Control 3430848021 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Shelf No. field.</source>
+          <target>Spécifie la valeur du N° emplacement</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Put-Away - Control Shelf No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2017434175 - Control 64970433 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Shipment No. field.</source>
+          <target>Spécifie la valeur du N° expédition</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Put-Away - Control Shipment No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 2680120871 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Employee</source>
+          <target>Magasinier click &amp; collect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WanaCollect Employee - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2680120871 - Field 2902851687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource Name</source>
+          <target>Nom de la ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WanaCollect Employee - Field Resource Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2680120871 - Field 3961767479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource No.</source>
+          <target>N° ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WanaCollect Employee - Field Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2680120871 - Field 4045368290 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipping Agent Code</source>
+          <target>Code transporteur</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WanaCollect Employee - Field Shipping Agent Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2680120871 - Field 2730811709 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipping Agent Service Code</source>
+          <target>Code prestation transporteur</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WanaCollect Employee - Field Shipping Agent Service Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2680120871 - Field 2708250016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User ID</source>
+          <target>Code utilisateur</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WanaCollect Employee - Field User ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1611038455 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Put-Away</source>
+          <target>Rangements Click &amp; Collect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WanaCollect Put-Away Buffer - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1611038455 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment No.</source>
+          <target>N° expédition</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WanaCollect Put-Away Buffer - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1611038455 - Field 3430848021 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shelf No.</source>
+          <target>N° emplacement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WanaCollect Put-Away Buffer - Field Shelf No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1611038455 - Field 64970433 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment No.</source>
+          <target>N° expédition</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table WanaCollect Put-Away Buffer - Field Shipment No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 885792096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Activities</source>
+          <target>Activités Click &amp; Collect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Activities - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 885792096 - Control 2486868402 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect</source>
+          <target>Click &amp; Collect</target>
+          <target>[NAB: SUGGESTION]Click &amp; collect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Activities - Control Click &amp; Collect - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 885792096 - Control 2886814644 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of pending Click &amp; Collect to receive assigned to you as a Shipping Agent.</source>
+          <target>Spécifie le nombre de Click &amp; Collect à recevoir qui vous sont affectés en tant que 'transporteur'.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Activities - Control ToReceive - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 885792096 - Control 2886814644 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>To receive</source>
+          <target>À recevoir</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Activities - Control ToReceive - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 885792096 - Control 599302819 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of pending Click &amp; Collect to ship assigned to you as a Shipping Agent.</source>
+          <target>Spécifie le nombre de Click &amp; Collect à livrer qui vous sont affectés en tant que 'transporteur'.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Activities - Control ToShip - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 885792096 - Control 599302819 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>To ship</source>
+          <target>À livrer</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Activities - Control ToShip - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4221640249 - Control 1828130792 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>delivered</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect API - Control delivered - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 184441170 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Employees</source>
+          <target>Magasiniers click &amp; collect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Employees - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 184441170 - Control 3961767479 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Resource No. field.</source>
+          <target>Spécifie la valeur du N° ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Employees - Control Resource No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 184441170 - Control 4045368290 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Shipping Agent Code field.</source>
+          <target>Spécifie la valeur de Code transporteur.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Employees - Control Shipping Agent Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 184441170 - Control 2730811709 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Shipping Agent Service Code field.</source>
+          <target>Spécifie la valeur de Code service transporteur.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Employees - Control Shipping Agent Service Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 184441170 - Control 2708250016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the ID of the user who posted the entry, to be used, for example, in the change log.</source>
+          <target>Spécifie l'ID de l'utilisateur qui a validé l'écriture à utiliser, par exemple, dans le journal modification.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Employees - Control User ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect</source>
+          <target>Click &amp; Collect</target>
+          <target>[NAB: SUGGESTION]Click &amp; collect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Control 782762290 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Search</source>
+          <target>Rechercher</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Control Search - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Control 671768133 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>External Document No.</source>
+          <target>N° doc. externe</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Control ExternalDocumentNoFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Control 1705979695 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sell-to Contact</source>
+          <target>Contact donneur d’ordre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Control SellToContactFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Control 2712487339 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment No.</source>
+          <target>N° expédition</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Control ShipmentNoFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Action 2033576344 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post Delivery</source>
+          <target>Valider livraison</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Action PostDelivery - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Action 2033576344 - Method 1377591017 - NamedType 2294662597" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you confirm delivery below?\  - %1\  - %2\  - %3</source>
+          <target>Voulez-vous valider la livraison ci dessous ?\\ - %1\ - %2\ - %3</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Action PostDelivery - Method OnAction - NamedType ConfirmMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Action 500196148 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post Selection</source>
+          <target>Valider la sélection</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Action PostSelection - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Action 500196148 - Method 1377591017 - NamedType 2294662597" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you want to set %1 for %2 "%3"?</source>
+          <target>Voulez-vous modifier %1 pour %2 "%3" ?</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Action PostSelection - Method OnAction - NamedType ConfirmMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Action 1002420131 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Print</source>
+          <target>Imprimer</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Action Print - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1617596832 - Action 4229579825 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Put-Away</source>
+          <target>Rangement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page WanaCollect Shipments - Action PutAway - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1098316915 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Label</source>
+          <target>Etiquette Click &amp; Collect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report WanaCollect Label - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1617596832 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Shipments</source>
+          <target>Livraisons click &amp; collect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report WanaCollect Shipments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1617596832 - ReportLayout 2840760384 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Shipments (Excel)</source>
+          <target>Livraisons CLick &amp; Collect (Excel)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report WanaCollect Shipments - ReportLayout ClickCollectShipmentsExcel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1617596832 - ReportLayout 3075313126 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Shipments (RDLC)</source>
+          <target>Livraisons CLick &amp; Collect (RDLC)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report WanaCollect Shipments - ReportLayout ClickCollectShipmentsRDLC - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1617596832 - ReportLayout 2964095167 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Shipments (Word)</source>
+          <target>Livraisons CLick &amp; Collect (Word)</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report WanaCollect Shipments - ReportLayout ClickCollectShipmentsWord - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3118382297 - Field 1364314280 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+          <source>Delivered</source>
+          <target>Livré</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Shipment Header - Field wan Delivered - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3118382297 - Field 3465325262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+          <source>Delivered by Resource No.</source>
+          <target>Livré par N° ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Shipment Header - Field wan Delivered by Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3118382297 - Field 81163991 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+          <source>Delivery Date Time</source>
+          <target>Date-heure livraison</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Shipment Header - Field wan Delivery Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3118382297 - Field 1682267829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+          <source>Shelf No.</source>
+          <target>N° emplacement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Shipment Header - Field wan Shelf No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 439711313 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>WanaCollect Click &amp; Collect</source>
+          <target>WanaCollect Click &amp; Collect</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet WanaCollect - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

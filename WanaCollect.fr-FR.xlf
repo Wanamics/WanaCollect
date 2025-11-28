@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="fr-FR" original="WanaCollect.g.xlf">
+    <body>
+      <group id="body">
+        <trans-unit id="Page 515041854 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>wan APIV2 - Sales Shipments</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan APIV2 - Sales Shipments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 515041854 - Property 3446740159" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Shipment</source>
+          <target>[NAB: SUGGESTION]Expédition vente</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan APIV2 - Sales Shipments - Property EntityCaption</note>
+        </trans-unit>
+        <trans-unit id="Page 515041854 - Property 631549417" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Shipments</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan APIV2 - Sales Shipments - Property EntitySetCaption</note>
+        </trans-unit>
+        <trans-unit id="Page 2035026600 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Put-Away</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Put-Away - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2035026600 - Control 2881437613 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>External Document No.</source>
+          <target>[NAB: SUGGESTION]N° doc. externe</target>
+          <target>[NAB: SUGGESTION]N° document externe</target>
+          <target>[NAB: SUGGESTION]N° du document externe</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Put-Away - Control ExternalDocumentNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2035026600 - Control 681009761 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order No.</source>
+          <target>[NAB: SUGGESTION]N° commande</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Put-Away - Control OrderNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2035026600 - Control 3037438984 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <target>[NAB: SUGGESTION]Date comptabilisation</target>
+          <target>[NAB: SUGGESTION]Date de validation</target>
+          <target>[NAB: SUGGESTION]Date de comptabilisation</target>
+          <target>[NAB: SUGGESTION]Date validation</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Put-Away - Control PostingDate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2035026600 - Control 2747622135 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sell-to Contact</source>
+          <target>[NAB: SUGGESTION]Contact donneur d'ordre</target>
+          <target>[NAB: SUGGESTION]Contact donneur d’ordre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Put-Away - Control SelltoContact - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2035026600 - Control 3430848021 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Shelf No. field.</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Put-Away - Control Shelf No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2035026600 - Control 64970433 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Shipment No. field.</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Put-Away - Control Shipment No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Table 392194736 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Employee</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table wan Click &amp; Collect Employee - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 392194736 - Field 2902851687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource Name</source>
+          <target>[NAB: SUGGESTION]Nom de la ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table wan Click &amp; Collect Employee - Field Resource Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 392194736 - Field 3961767479 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Resource No.</source>
+          <target>[NAB: SUGGESTION]N° ressource</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table wan Click &amp; Collect Employee - Field Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 392194736 - Field 4045368290 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipping Agent Code</source>
+          <target>[NAB: SUGGESTION]Code transporteur</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table wan Click &amp; Collect Employee - Field Shipping Agent Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 392194736 - Field 2730811709 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipping Agent Service Code</source>
+          <target>[NAB: SUGGESTION]Code prestation transporteur</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table wan Click &amp; Collect Employee - Field Shipping Agent Service Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 392194736 - Field 2708250016 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>User ID</source>
+          <target>[NAB: SUGGESTION]Code utilisateur</target>
+          <target>[NAB: SUGGESTION]ID utilisateur</target>
+          <target>[NAB: SUGGESTION]Identificateur d’utilisateur</target>
+          <target>[NAB: SUGGESTION]Identifiant utilisateur</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table wan Click &amp; Collect Employee - Field User ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2035026600 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Put-Away</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table wan Click &amp; Collect Put-Away - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2035026600 - Field 883711285 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment No.</source>
+          <target>[NAB: SUGGESTION]N° expédition</target>
+          <target>[NAB: SUGGESTION]N° livraison</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table wan Click &amp; Collect Put-Away - Field Entry No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2035026600 - Field 3430848021 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shelf No.</source>
+          <target>[NAB: SUGGESTION]N° emplacement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table wan Click &amp; Collect Put-Away - Field Shelf No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2035026600 - Field 64970433 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment No.</source>
+          <target>[NAB: SUGGESTION]N° expédition</target>
+          <target>[NAB: SUGGESTION]N° livraison</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table wan Click &amp; Collect Put-Away - Field Shipment No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183045127 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Activities</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Activities - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183045127 - Control 2486868402 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Activities - Control Click &amp; Collect - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183045127 - Control 2886814644 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of pending Click &amp; Collect to receive assigned to you as a Shipping Agent.</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Activities - Control ToReceive - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183045127 - Control 2886814644 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>To receive</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Activities - Control ToReceive - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3183045127 - Control 599302819 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the number of pending Click &amp; Collect to ship assigned to you as a Shipping Agent.</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Activities - Control ToShip - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3183045127 - Control 599302819 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>To ship</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Activities - Control ToShip - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4220957866 - Control 1828130792 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>delivered</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect API - Control delivered - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 720387473 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Employees</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Employees - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 720387473 - Control 3961767479 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Resource No. field.</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Employees - Control Resource No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 720387473 - Control 4045368290 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Shipping Agent Code field.</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Employees - Control Shipping Agent Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 720387473 - Control 2730811709 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Shipping Agent Service Code field.</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Employees - Control Shipping Agent Service Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 720387473 - Control 2708250016 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the ID of the user who posted the entry, to be used, for example, in the change log.</source>
+          <target>[NAB: SUGGESTION]Spécifie l'ID de l'utilisateur qui a validé l'écriture à utiliser, par exemple, dans le journal modification.</target>
+          <target>[NAB: SUGGESTION]Spécifie l’ID de l’utilisateur qui a validé l’écriture à utiliser, par exemple, dans le journal modification.</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Employees - Control User ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Control 782762290 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Search</source>
+          <target>[NAB: SUGGESTION]Rechercher</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Control Search - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Control 671768133 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>External Document No.</source>
+          <target>[NAB: SUGGESTION]N° doc. externe</target>
+          <target>[NAB: SUGGESTION]N° document externe</target>
+          <target>[NAB: SUGGESTION]N° du document externe</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Control ExternalDocumentNoFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Control 1705979695 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sell-to Contact</source>
+          <target>[NAB: SUGGESTION]Contact donneur d'ordre</target>
+          <target>[NAB: SUGGESTION]Contact donneur d’ordre</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Control SellToContactFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Control 2712487339 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment No.</source>
+          <target>[NAB: SUGGESTION]N° expédition</target>
+          <target>[NAB: SUGGESTION]N° livraison</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Control ShipmentNoFilter - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Action 2033576344 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post Delivery</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Action PostDelivery - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Action 2033576344 - Method 1377591017 - NamedType 2294662597" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you confirm delivery below?\  - %1\  - %2\  - %3</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Action PostDelivery - Method OnAction - NamedType ConfirmMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Action 500196148 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post Selection</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Action PostSelection - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Action 500196148 - Method 1377591017 - NamedType 2294662597" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Do you want to set %1 for %2 "%3"?</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Action PostSelection - Method OnAction - NamedType ConfirmMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Action 1002420131 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Print</source>
+          <target>[NAB: SUGGESTION]Imprimer</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Action Print - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1239978783 - Action 4229579825 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Put-Away</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page wan Click &amp; Collect Shipments - Action PutAway - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1239978783 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Shipments</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Click &amp; Collect Shipments - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1239978783 - ReportLayout 2840760384 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Shipments (Excel)</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Click &amp; Collect Shipments - ReportLayout ClickCollectShipmentsExcel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1239978783 - ReportLayout 3075313126 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Shipments (RDLC)</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Click &amp; Collect Shipments - ReportLayout ClickCollectShipmentsRDLC - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1239978783 - ReportLayout 2964095167 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Shipments (Word)</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Click &amp; Collect Shipments - ReportLayout ClickCollectShipmentsWord - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3147987066 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Click &amp; Collect Label</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report WanaCollect Label - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3952519865 - Field 1364314280 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+          <source>Delivered</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension wan Sales Shipment Header - Field wan Delivered - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3952519865 - Field 3465325262 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+          <source>Delivered by Resource No.</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension wan Sales Shipment Header - Field wan Delivered by Resource No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3952519865 - Field 81163991 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+          <source>Delivery Date Time</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension wan Sales Shipment Header - Field wan Delivery Date Time - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3952519865 - Field 1682267829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3118382297">
+          <source>Shelf No.</source>
+          <target>[NAB: SUGGESTION]N° emplacement</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">Suggested translation inserted.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension wan Sales Shipment Header - Field wan Shelf No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PermissionSet 439711313 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>WanaCollect Click &amp; Collect</source>
+          <target>[NAB: NOT TRANSLATED]</target>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="NAB AL Tool Refresh Xlf" annotates="general" priority="3">New translation.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PermissionSet WanaCollect - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

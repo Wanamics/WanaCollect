@@ -1,0 +1,39 @@
+{
+  "id": "c3ee0d41-6f17-4b84-913b-8bb5969ebd8c",
+  "name": "WanaCollect",
+  "publisher": "Wanamics",
+  "version": "1.0.0.1",
+  "logo": "Wanamics90x90.png",
+  "runtime": "15.0",
+  "target": "Cloud",
+  "application": "26.0.0.0",
+  "platform": "26.0.0.0",
+  "contextSensitiveHelpUrl": "https://www.wanamics.fr/support/",
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true,
+    "applyToDevExtension": false
+  },
+  "features": [
+    "TranslationFile",
+    "GenerateCaptions",
+    "NoImplicitWith"
+  ],
+  "dependencies": [
+    {
+      "id":  "10cb69d9-bc8a-4d27-970a-9e110e9db2a5",
+      "name":  "_Exclude_APIV2_",
+      "publisher":  "Microsoft",
+      "version":  "23.0.0.0"
+    }
+  ],
+  "idRanges": [
+    {
+      "from": 87120,
+      "to": 87129
+    }
+  ],
+  "preprocessorSymbols": [
+  ]
+}
