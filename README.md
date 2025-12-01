@@ -4,13 +4,13 @@ Le click & collect (ou retrait en magasin) est souvent associé à la vente en l
 
 Votre site e-commerce gère vraisemblablement un mode de livraison à cet effet (choix du point de collecte…) et les notifications clients (votre commande est disponible…).
 
-Lorsque le client vient retirer son colis, il vous indique une référence (N° de commande, N° de préparation…).
+Lorsque le client vient retirer son colis, il vous indique une référence (N° de commande, N° de préparation…) ou vous présente un code-barres.
 
 Reste à trouver le colis correspondant !
 
 Si votre application e-commerce ne dispose pas de fonctions à cet effet, cette extension Business Central pourra s’en charger.
     
-![Client & Collect](docs/assets/ClickAndCollect.png)
+![Client & Collect](images/ClickAndCollect.png)
 
 > Ce n’est que l’une des extensions gracieusement mises à votre disposition (voir [Extensions | Wanamics](https://www.wanamics.fr/extensions-business-central/Extensions)).  
 Vous pouvez donc en disposer librement dans le cadre de la licence open source qui vous est accordée (voir [Licence Open Source | Wanamics](https://www.wanamics.fr/licence-open-source/)).
@@ -43,7 +43,7 @@ Il faut donc :
 * Apposer des code-barres sur les rayonnages du point de collecte pour identifier les emplacements (ils pourraont être imprimés depuis une solution tierce telle que Excel et/ou par les fonctions publipostage de Word).
   
 ## Rangement
-![Rangements](docs/assets/Rangements.png)
+![Rangements](images/Rangements.png)
 
 Une douchette (de préférence sans fil/Bluetooth) permet de scanner successivement chaque colis et l’emplacement correspondant.
 
@@ -79,7 +79,7 @@ Une application dédiée (Power-Apps en particulier) pourrait s’avérer néces
 ## Liste des expéditions en attente
 Classée par emplacement, elle permet de vérifier que les colis n’ont pas été déplacés ou remis sans procéder à la mise à jour.
 
-![Expéditions en attente](docs/Assets/ExpeditionsEnEttente.png)
+![Expéditions en attente](images/ExpeditionsEnEttente.png)
 
 Cette liste (au format Excel) mentionne les e-mail et N° téléphone associé à chaque commande permettant ainsi de relancer les clients.
 
@@ -93,7 +93,7 @@ Il n’est donc pas lié au **Code magasin** (un même magasin peut desservir pl
 Une règle associant aux **Conditions de livraison** le **Code transporteur**/**Code prestations transporteur** peut être définie en amont (à prendre en compte lors de l’intégration des commandes web).
 
 Les utilisateurs ayant recours à cette fonctionnalité sont associés au point de collecte (sur le même principe que les **Magasiniers** sont associés à un **Code magasin**) :
-![Magasiniers](docs/assets/Magasiniers.png)
+![Magasiniers](images/Magasiniers.png)
 
 Si un même utilisateur est associé à plusieurs points de collecte, une sélection préalable lui sera proposée.
 
