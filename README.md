@@ -1,4 +1,4 @@
-# Extension WanCollect
+# Extension WanaCollect
     
 Le click & collect (ou retrait en magasin) est souvent associé à la vente en ligne et permet généralement d’éviter au client les frais de livraison.
 
@@ -12,13 +12,21 @@ Si votre application e-commerce ne dispose pas de fonctions à cet effet, cette 
     
 ![Client & Collect](images/ClickAndCollect.png)
 
-> Ce n’est que l’une des extensions gracieusement mises à votre disposition (voir [Extensions | Wanamics](https://www.wanamics.fr/extensions-business-central/Extensions)).  
-Vous pouvez donc en disposer librement dans le cadre de la licence open source qui vous est accordée (voir [Licence Open Source | Wanamics](https://www.wanamics.fr/licence-open-source/)).
 
 
 
 ### Sommaire
-{ généré par /p MarkDown-all-in-one : Create Table of Contents }
+- [Processus](#processus)
+  - [Ranger les colis qui ont été préparés (et étiquetés) :](#ranger-les-colis-qui-ont-été-préparés-et-étiquetés-)
+  - [Remettre le colis au client](#remettre-le-colis-au-client)
+- [Prérequis](#prérequis)
+- [Rangement](#rangement)
+- [Utilisation d’un smartphone ou d’une tablette](#utilisation-dun-smartphone-ou-dune-tablette)
+- [Retrait](#retrait)
+  - [Remarques :](#remarques-)
+- [Liste des expéditions en attente](#liste-des-expéditions-en-attente)
+- [Configuration](#configuration)
+
 
 ## Processus
 A l’issue de la préparation, la validation (depuis la **Commande vente** ou le **Prélèvement stock**) génère une **Expédition vente** de façon habituelle.
@@ -26,30 +34,31 @@ A l’issue de la préparation, la validation (depuis la **Commande vente** ou l
 Au point de collecte, le processus se compose alors de deux sous-processus définis comme suit :
 
 ### Ranger les colis qui ont été préparés (et étiquetés) :
-* Scanner le colis
-* Scanner l’emplacement où il a été placé
+* Scanner le colis,
+* Scanner l’emplacement où il a été placé.
 
 ### Remettre le colis au client
-* Scanner (ou saisir) l’identifiant présenté par le client
-* Prendre le colis à l’emplacement indiqué (en vérifiant qu’il correspond bien à celui recherché)
-* Valider la transaction pour confirmer la remise au client
+* Scanner (ou saisir) l’identifiant présenté par le client,
+* Prendre le colis à l’emplacement indiqué (en vérifiant qu’il correspond bien à celui recherché),
+* Valider la transaction pour confirmer la remise au client.
 
 ## Prérequis
 Cela suppose de disposer de code-barres (1D ou 2D/QR-Code) d’une part sur les colis et d’autre part sur les emplacements.
 
 Il faut donc :
 
-* Imprimer une étiquette colis avec la référence concernée (code-barres)
-* Apposer des code-barres sur les rayonnages du point de collecte pour identifier les emplacements (ils pourraont être imprimés depuis une solution tierce telle que Excel et/ou par les fonctions publipostage de Word).
+* Imprimer une étiquette colis avec la référence concernée (code-barres) ;
+* Apposer des code-barres sur les rayonnages du point de collecte pour identifier les emplacements (ils pourront être imprimés depuis une solution tierce telle que Excel et/ou par les fonctions publipostage de Word) ;
   
 ## Rangement
 ![Rangements](images/Rangements.png)
 
-Une douchette (de préférence sans fil/Bluetooth) permet de scanner successivement chaque colis et l’emplacement correspondant.
+Une simple douchette (de préférence sans fil/Bluetooth) permet de scanner successivement chaque colis et l’emplacement correspondant.
 
 Il faudra cependant rester à proximité de l’écran pour être alerté le cas échéant (problème de lecture du code-barre, **N° expédition** incorrect…)
 
-L’utilisation d’un smartphone ou d’une tablette permet de s’affranchir de cette contrainte.
+L’utilisation d’un smartphone ou d’une tablette permet de s’affranchir de cette contrainte.\
+Pour un usage intensif, un terminal entrepôt (sous Android) sera plus adapté (moins fragile et disposant d'un scanner plus performant qu'un simple capteur photo).
 
 ## Utilisation d’un smartphone ou d’une tablette
 Notez que Business Central peut également être utilisé sur un smartphone ou une tablette (une simple connexion Wifi est suffisante, il n’est donc pas nécessaire de souscrite un abonnement auprès d’un opérateur).
@@ -73,7 +82,7 @@ Notez que l’utilisateur doit disposer d’une licence Business Central (*full*
 * En amont, il faut veiller à ce que point de collecte se situe dans la zone géographique du client.
 * La gestion se fait par **Expédition vente** et non par colis. Si une même **Expédition vente** comporte plusieurs colis, il faudra avoir un repère visuel (ex : 1/2 et 2/2) voire annoter sur chaque colis l’emplacement du suivant (chaînage).
 * Plusieurs colis peuvent être rangés au même emplacement, mais cela pourrait être source d’erreur.
-Une application dédiée (Power-Apps en particulier) pourrait s’avérer nécessaire pour une utilisation intensive et/ou pour des fonctionnalités avancées (signature, multi colis…).
+* Une application dédiée (Power-Apps en particulier) pourrait s’avérer nécessaire pour une utilisation intensive et/ou pour des fonctionnalités avancées (signature, multi colis…).
 * La fonction Rangement peut être utilisée pour déplacer des colis afin d’optimiser le rangement (le nouvel emplacement remplace alors le précédent).
 
 ## Liste des expéditions en attente
@@ -81,10 +90,9 @@ Classée par emplacement, elle permet de vérifier que les colis n’ont pas ét
 
 ![Expéditions en attente](images/ExpeditionsEnEttente.png)
 
-Cette liste (au format Excel) mentionne les e-mail et N° téléphone associé à chaque commande permettant ainsi de relancer les clients.
+Cette liste permet également d’identifier les colis en souffrance (ex : le filtre **Date comptabilisation** = *..1S* reprendra ceux qui ont été validés depuis une semaine et plus).
 
-Elle permet également d’identifier les colis en souffrance (ex : le filtre **Date comptabilisation** = *..1S* reprendra ceux qui ont été validés depuis une semaine et plus).
-
+Elle mentionne à cet effet les e-mail et N° téléphone associés à chaque commande en vue de relancer les clients.
 
 ## Configuration
 Les points de collecte sont définis comme des **Transporteurs** & **Prestations transporteur**.
